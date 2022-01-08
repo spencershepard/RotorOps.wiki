@@ -21,7 +21,7 @@ This is handy to add friendly or enemy reinforcements in combination with missio
 
 
 ## AI Tasks
-The Conflict game type sets AI tasks automatically for units inside of the staging area or Conflict Zones.  You can use these snippets for groups outside of these zones or for your missions that are not running a Conflict game.
+The Conflict game type sets AI tasks automatically for units inside of the staging area or Conflict Zones.  You can use these snippets for groups outside of these zones or for your missions that are not running a Conflict game.  Again, **you probably don't need these**. 
 
 ### Set infantry or ground vehicles to patrol an area
 Copy and paste this into a Run Script command (advanced waypoint actions) for a group to wander an area
