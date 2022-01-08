@@ -41,7 +41,7 @@ RotorOps.aiTask(this_group, "aggressive")
 ```
 
 
-### Set infantry or ground vehicles to find enemies in a radius
+### Set infantry or ground vehicles to find enemies in a zone
 Copy and paste this into a Run Script command (advanced waypoint actions) for a group to seek out enemies in a trigger zone
 
 ```
