@@ -1,7 +1,7 @@
 # RotorOps: Conflict mission design the easy way!
 The easiest way to get started is to download one of the demo missions.  Open a template in the mission editor and you can see how everything works and start creating your mission right away. Important bits are the triggers, trigger zones, and advanced waypoint actions (for AI troop drops). These missions are much more simple than you might expect, and that's the goal of this project!  
 
-# Advanced Usagefor RotorOps: Conflict
+# Advanced Usage for RotorOps: Conflict
 If you'd like to set up a Conflict mission from scratch or add to your existing missions, you'll need to:
 1) Download this repository: https://github.com/spencershepard/RotorOps/archive/refs/heads/main.zip  
 2) Create a new mission with at least two trigger zones.  Call one 'STAGING' and the other 'ALPHA'.  
