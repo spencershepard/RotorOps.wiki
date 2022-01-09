@@ -1,5 +1,5 @@
 # Get started with RotorOps mission design
-The easiest way to get started is to download the .miz mission templates.  Open a template in the mission editor and you can see how everything works and start creating your mission right away. Important bits are the triggers, trigger zones, and advanced waypoint actions (for AI troop drops). 
+The easiest way to get started is to download one of the demo missions.  Open a template in the mission editor and you can see how everything works and start creating your mission right away. Important bits are the triggers, trigger zones, and advanced waypoint actions (for AI troop drops). These missions are much more simple than you might expect, and that's the goal of this project.
 
 ## Conflict Setup Functions
 Within the mission templates, you will find a trigger function with a DO SCRIPT similar to:
