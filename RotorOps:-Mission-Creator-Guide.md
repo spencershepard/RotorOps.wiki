@@ -10,6 +10,8 @@ If you'd like to set up a Conflict mission from scratch or add to your existing 
 3) Add 'DO SCRIPT FILE' trigger actions to load MIST, Splash Damage 2, CTLD, and RotorOps scripts. 
 4) Add 'DO SCRIPT' trigger action to initiate the RotorOps: Conflict game mode with the trigger zones you created.
 
+**Defensive mode: The player side can either be the aggressors or defensive.  The coalition of the units you place in the Staging zone will be the aggressors.  So to make the AI enemy attack players, put red units in the staging area and blue units in the other zones.**
+
 ## Sound file setup
 Add 'SOUND TO COUNTRY' actions for a trigger action as in the image below. Add every sound file from the sounds/embedded folder. This is a bit of a hacky way to get the files to embed in the .miz file so that our script can use them.  
 
