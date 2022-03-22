@@ -2,7 +2,7 @@ The RotorOps mission generator can load custom templates that define the base mi
 
 # Scenarios
 
-A Scenario is a mission template for the generator.  At its most basic, it defines the map, the conflict zones, and the friendly/enemy start points.  But it doesn't stop there for mission designers.
+A Scenario is a mission template for the generator.  At its most basic, it defines the map, the conflict zones, and the friendly/enemy start points.  But it doesn't have to stop there for mission designers.
 
 A RotorOps Scenario is simply a .miz file in the Generator/Scenarios folder.  If you add a .miz file here, it will show up in the generator.  
 
