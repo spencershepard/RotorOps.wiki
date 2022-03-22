@@ -114,7 +114,6 @@ Optional:
 
 Tips:
 - The mission generator will only extract blue ground units from the template when selected from the "Blue Forces" menu, and vice versa.
-- Only unit types are used from ground units.  Liveries or other attributes are able to be copied.
 - For aircraft, group size is currently capped at 2 units per group to help prevent issues with parking.  Only the first unit in the group is used as a source. 
 
 # How the script works
