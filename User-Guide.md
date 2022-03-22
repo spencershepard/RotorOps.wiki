@@ -1,4 +1,3 @@
-# Quick Start
 ## Installation
 Download the .zip file and extract it anywhere convenient.  
 
