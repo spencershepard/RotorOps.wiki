@@ -1,0 +1,1 @@
+![](https://dcs-helicopters.com/wp-content/uploads/2022/03/rotorops-dkgray-75.png)
