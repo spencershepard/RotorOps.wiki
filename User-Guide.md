@@ -64,3 +64,11 @@ Units deployed into the active conflict zone will automatically seek out and des
 Ground units and air defenses can be built with CTLD crates available from the logistics containers in the staging area.  Land in the logistics zone, or next to a logistics container, and spawn crates with the CTLD option in the F10 menu.  Hover above crates to pick them up and transport them to the active zone.  Multiple crates may be required before unpacking what you are trying to build. Once you have the required number of crates, use the 'Unpack crates' command in the CTLD menu. 
 
 Logistics containers can be moved to new areas by sling load.  Once delivered safely they can be used to spawn CTLD logistics crates.  Use the 'All cargos' command from the top-level F10 menu to select a 'logistics' container.  Hover over the smoke-marked container to attach the sling.
+
+### Enemy threats
+
+Generator option allow you to add enemy attack planes and helicopters.  Some strategies for dealing with them in transport roles:
+
+- Task the AWACs escort aircraft via the F10 menu (requires Combined Arms module)
+- Build AA vehicles with logistics crates
+- Attack them on the ground before takeoff (a 'preparing for takeoff' warning is given when they spawn)
