@@ -67,7 +67,7 @@ Logistics containers can be moved to new areas by sling load.  Once delivered sa
 
 ### Enemy threats
 
-Generator option allow you to add enemy attack planes and helicopters.  Some strategies for dealing with them in transport roles:
+Generator options allow you to add enemy attack planes and helicopters.  Some strategies for dealing with them in transport roles:
 
 - Task the AWACs escort aircraft via the F10 menu (requires Combined Arms module)
 - Build AA vehicles with logistics crates
