@@ -4,6 +4,7 @@ Download [here](https://dcs-helicopters.com/download/). You can choose the regul
 * Exe (Beta) - Follow setup to install in your directory of choice.
 You can rename the main folder to anything you like. It is self-contained.
 
+
 ## Usage
 - Run MissionGenerator.exe 
 - Select desired options and press 'Generate Mission'
@@ -14,6 +15,7 @@ You can rename the main folder to anything you like. It is self-contained.
 - Click 'Fly' and have fun!
 
 ![RotorOps UI](http://dcs-helicopters.com/wp-content/uploads/2022/03/RotorOps-UI.png)
+
 
 ## Generator Settings
 **Map:** Select the maps you want available for your missions.
@@ -50,6 +52,8 @@ You can rename the main folder to anything you like. It is self-contained.
 
 **Inactive Zone SAMs:**  Short-range IR SAMs will be present at the center of conflict zones.  When the conflict zone becomes active, the SAMs will be disabled.
 
+**Multiple Slots:** You can select specific helicopters to fly or double click on Multiple Slots to add your desired Multiplayer slots.
+
 
 ## How to Play
 The attacking side starts with ground units that move progressively through enemy conflict zones, seeking out enemy units within each zone. 
@@ -60,7 +64,7 @@ The attacking side starts with ground units that move progressively through enem
 Protecting our ground forces is essential for establishing forward bases for rearming/refueling, troop pickup, and winning the battle!  Go forth and blow stuff up!
 
 
-### Troop transport
+### Troop Transport
 
 Infantry squads can be collected from green pickup zones on the F10 map (ie STAGING zone), or where they have been dropped by APCs or transport.  Use the "CTLD" category under the "F10 Other" section of the radio menu.  These pickup zones can be marked with blue smoke via the option in the generator.
 
@@ -73,7 +77,7 @@ Ground units and air defenses can be built with CTLD crates available from the l
 
 Logistics containers can be moved to new areas by sling load.  Once delivered safely they can be used to spawn CTLD logistics crates.  Use the 'All cargos' command from the top-level F10 menu to select a 'logistics' container.  Hover over the smoke-marked container to attach the sling.
 
-### Enemy threats
+### Enemy Threats
 
 Generator options allow you to add enemy attack planes and helicopters.  Some strategies for dealing with them in transport roles:
 
