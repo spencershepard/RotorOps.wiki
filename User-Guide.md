@@ -8,14 +8,11 @@ You can rename the main folder to anything you like. It is self-contained.
 - Run MissionGenerator.exe 
 - Select desired options and press 'Generate Mission'
 - Open DCS Mission Editor and click the top left folder icon
-- Navigate to where the generated mission file is, either in 
-  the default location ...\RotorOps-main\Generator\Output, or
-  the Save Directory you selected in Preferences in the RotorOps interface 
-- Open the mission and fine-tune the ground unit placement and any other settings you like such as weather, loadout, waypoints, etc.
-- You can add/change player helicopters, but make sure there is only one per group
+- Navigate to where the generated mission file is, either in the default location ...\RotorOps-main\Generator\Output, or in the Save Directory you selected under Preferences in the RotorOps interface 
+- Open the mission and fine-tune the ground unit placement and any other settings you like such as weather, loadouts, waypoints, etc
+- You can safely add/change player helicopters but make sure there is only one per group
 - Click 'Fly' and have fun!
 
-You may also wish to change player helicopter selection or loadouts.  It is safe to swap player helicopters or add new ones.
 
 ![RotorOps UI](http://dcs-helicopters.com/wp-content/uploads/2022/03/RotorOps-UI.png)
 
