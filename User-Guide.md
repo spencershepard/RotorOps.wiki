@@ -52,7 +52,7 @@ You can rename the main folder to anything you like. It is self-contained.
 
 **Inactive Zone SAMs:**  Short-range IR SAMs will be present at the center of conflict zones.  When the conflict zone becomes active, the SAMs will be disabled.
 
-**Player Slots:** You can select specific helicopters to fly or double-click on Multiple Slots to add your desired Multiplayer slots.
+**Player Slots:** You can select specific helicopters to fly or double-click on Multiple Slots to add your desired Multiplayer Slots.
 ![image](https://user-images.githubusercontent.com/94265170/163719446-f7eb0c36-61c6-48d3-9ce5-a6deb48c0c3e.png)
 
 
