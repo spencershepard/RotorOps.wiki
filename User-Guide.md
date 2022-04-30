@@ -87,3 +87,15 @@ Generator options allow you to add enemy attack planes and helicopters.  Some st
 - Task the AWACs escort aircraft via the F10 menu (requires Combined Arms module)
 - Build AA vehicles with logistics crates
 - Attack them on the ground before takeoff (a 'preparing for takeoff' warning is given when they spawn)
+
+## Tips and Tricks
+
+### Apache and attack helicopter roles
+
+- Infantry spawns are typically in trees, on or around buildings, by design in the mission template.  This is to simulate troops appearing from cover.  You can turn the infantry spawns to zero if you don't want this.
+
+- Troops in cover may be best dealt with by friendly troop transport and door gunners.  If you don't have anyone in this role, consider turning Infantry Spawns to zero.  Finding and killing them in an attack helicopter will be challenging.
+
+- The gun in combo with PNVS, properly adjusted FLIR, proper range settings, and a bit of practice will make you a god.
+
+- If you do use infantry spawns, consider using dot labels.
