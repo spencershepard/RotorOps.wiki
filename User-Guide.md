@@ -24,9 +24,10 @@ The default generator settings put friendly forces in an offensive position.  Yo
 ## Defense
 If 'Blue on Defense' is checked, you start in the last conflict zone, and you have to try to defend against the RED convoy.  If you wipe out the convoy, you win.  If they destroy all BLUE ground forces in the conflict zones, you lose.  If your settings allow for it, you will start with FARPs near the center of the BLUE conflict zones for refueling/rearming/spawning.
 
-![](http://dcs-helicopters.com/wp-content/uploads/2022/04/ROTOROPS_DEFENSE.jpg)
+Defense is a very fun mode that adds a sense of urgency and promotes teamwork!  There is less searching for the enemy, as they are constantly in motion.
 
-Defense is a very fun mode that adds a sense of urgency and promotes teamwork!  There is less searching for the enemy, as they are constantly in motion. 
+![](http://dcs-helicopters.com/wp-content/uploads/2022/04/ROTOROPS_DEFENSE.jpg)
+ 
 
 
 ## Generator Settings
