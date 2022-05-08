@@ -133,7 +133,7 @@ If you are submitting files for distribution with RotorOps, a config file must b
 ### Scenario Config File
 For scenario missions, this can control mission options and set or disable mission generator options.  For example, if you've designed a mission that only works well in 'defense' mode, you can set that option in the config file. Below are some of the variables available. All variables are optional and can be added as needed.
 
-An example scenario config file shown below:
+An example (highly configured) scenario config file shown below:
 
 ```
 author: GRIMM
