@@ -115,3 +115,9 @@ Generator options allow you to add enemy attack planes and helicopters.  Some st
 - The gun in combo with PNVS, properly adjusted FLIR, proper range settings, and a bit of practice will make you a god.
 
 - If you do use infantry spawns, consider using dot labels.
+
+## Changing FARPs and FOBs
+You can change the templates that are used for the creation of the various bases.  For example, if you wanted to change the helicopters that are included for spawning at zone FARPs.
+
+**Overriding in template folder**
+To semi-permanantly modify a FARP template in your RotorOps installation, simply copy the folder from templates/Imports/downloaded to templates/Imports/user.  Then the file in the user file can be modified as you wish.
