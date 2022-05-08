@@ -70,6 +70,9 @@ Defense is a very fun mode that adds a sense of urgency and promotes teamwork!  
 **Player Slots:** You can select specific helicopters to fly or double-click on Multiple Slots to add your desired Multiplayer Slots.
 ![image](https://user-images.githubusercontent.com/94265170/163719446-f7eb0c36-61c6-48d3-9ce5-a6deb48c0c3e.png)
 
+**Player Hotstart:** If you would like player helicopters to start withe engines and systems running.  Does not apply to zone FARP spawns.
+
+**Spawns at Zone FARPs:** If enabled, client/player helicopters will be placed at FARP locations.  Because we don't have a good way to restrict access to spawning at these locations, these will start without fuel or weapons.  If the supporting FARP vehicles have not been established yet, or if they've been destroyed by the enemy, you will not be able to start the aircraft.
 
 ## How to Play
 The attacking side starts with ground units that move progressively through enemy conflict zones, seeking out enemy units within each zone. 
