@@ -2,7 +2,6 @@
 Download [here](https://dcs-helicopters.com/download/). You can choose the regular version (zip) or the beta (exe).
 * Zip - Extract to your directory of choice.  
 * Exe (Beta) - Follow setup to install in your directory of choice.
-You can rename the main folder to anything you like. It is self-contained.
 
 
 ## Usage
