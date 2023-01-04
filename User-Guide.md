@@ -1,15 +1,16 @@
 ## Installation
-Download [here](https://dcs-helicopters.com/download/). You can choose the regular version (zip) or the beta (exe).
-* Zip - Extract to your directory of choice.  
-* Exe (Beta) - Follow setup to install in your directory of choice.
+Download [here](https://dcs-helicopters.com/download/). 
+
+Run the setup exe to install in your directory of choice.
 
 
 ## Usage
 - Run MissionGenerator.exe 
 - Select desired options and press 'Generate Mission'
 - Open DCS Mission Editor and click the top left folder icon
-- Navigate to where the generated mission file is, either in the default location ...\RotorOps-main\Generator\Output, or in the Save Directory you selected under Preferences in the RotorOps interface 
+- Navigate to where the generated mission file is, either in the default location ...\RotorOps\MissionOutput, or in the Save Directory you selected under Preferences in the RotorOps interface 
 - Open the mission and fine-tune the ground unit placement and any other settings you like such as weather, loadouts, waypoints, etc
+-**You MUST save the mission from the Mission Editor or launch from the mission editor** Launching the generated mission directly can have unexpected results.
 - You can safely add/change player helicopters but make sure there is only one per group
 - Click 'Fly' and have fun!
 
