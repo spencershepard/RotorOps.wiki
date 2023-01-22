@@ -1,0 +1,36 @@
+# RotorOps PERKS 
+Perks is a standalone script that enables a points and rewards system.  You can use this script on its own or together with CTLD and/or RotorOps.  There is no configuration necessary, and it works with single player or multiplayer.
+
+** Why a points system? **
+This was developed to incentivize teamwork in multiplayer support roles, and to enhance single player experiences with more control over the battlefield.
+
+## How to earn points
+You can earn points from actions you take directly, like kills, or indirectly like kills from troops you drop.  These are broken down into the points categories below.  See the script for the actual number of points per action.
+
+### Direct
+- Kill infantry
+- Kill vehicles
+- Kill helicopters
+- Kill planes
+- Kill tanks
+- Kill ships
+- CTLD rearm vehicles
+- CTLD unpack crates
+
+### Indirect
+- Dropped troops kill infantry
+- Dropped troops kill vehicles
+- Dropped troops kill tanks
+
+### CAS Bonus
+When you kill enemy troops or vehicles near your friendly ground units, you earn a hefty CAS bonus for supporting the war on the ground.
+
+## How to use Perks
+Spend points on Perks by using the 'ROTOROPS PERKS' F10 menu.  Perks can either be activated at your current position, or at a position that you mark on the map. 
+
+### Fatcow FARP
+Request an AI CH-47 Chinook that will land at your designated position and deploy a working FARP for refuel or rearm!  
+- Available at your current position
+- Available at your mark on the map.  Name the mark 'fatcow'
+
+To use this, a CH-47 must be placed on the map, set as late-activated, with a group name of 'FAT COW'
