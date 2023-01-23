@@ -36,7 +36,13 @@ Request an AI CH-47 Chinook that will land at your designated position and deplo
 
 ![](http://dcs-helicopters.com/wp-content/uploads/2023/01/fatcow.png)
 
-To use this, a CH-47 must be placed on the map, set as late-activated, with a group name of 'FAT COW'.  Also support statics must be placed on the map in order to be teleported to the new FARP location.  See the RotorOps Perks demo missions for details.
+This perk requires a few objects on the map in order to work. This is because these objects need to be 'teleported' to the location in order to work properly. If you are using the RotorOps mission generator, it will be done automatically.  If not, you will need to:
+- Place one CH-47 helicopter on the map where you would like it to take off from, set as late-activated, with a group name of 'FAT COW'.  
+- At least one static Invisible FARP, named 'FAT COW FARP 1'
+- At lease one static FARP Ammo Depot, named 'FAT COW AMMO 1'
+- AT least one static FARP Fuel Depot, named 'FAT COW FUEL 1'
+- At least one static FARP Tent, named 'FAT COW TENT 1'
+Each time the perk is used, it will look for the next set of statics, ie. 'FAT COW FARP 2' etc, so you will need add more sets of these objects if you want to be able to use the perk multiple times in the same mission.  You only need to do this for the static FARP objects, not the CH-47.
 
 ### Instant Strike
 Request a cruise missle strike at a designated location.  Right now this is essentially a demo for the perks system, and will likely be removed or modified in the future to be more realistic. 
