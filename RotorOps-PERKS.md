@@ -5,6 +5,7 @@ This was developed to incentivize teamwork in multiplayer support roles, and to 
 
 **Where do I get the script?**
 The script will be maintained with RotorOps in the main repo.  As of this writing (Jan 22, 2023) it is not in the main repo yet but can be found here: 
+https://github.com/spencershepard/RotorOps/tree/feature/rotorops-perks/scripts
 
 ### Installation
 Load RotorOpsPerks.lua in do script file trigger after the mission begins. 
