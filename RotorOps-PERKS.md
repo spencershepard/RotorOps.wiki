@@ -42,7 +42,7 @@ Request an AI CH-47 Chinook that will land at your designated position and deplo
 - Available at your current position
 - Available at your mark on the map.  Name the mark '**fatcow**'
 
-![](http://dcs-helicopters.com/wp-content/uploads/2023/01/fatcow.png)
+![](https://dcs-helicopters.com/wp-content/uploads/2023/01/fatcow.png)
 
 This perk requires a few objects on the map in order to work. This is because these objects need to be 'teleported' to the location in order to work properly. If you are using the RotorOps mission generator, it will be done automatically.  If not, you will need to:
 - Place one CH-47 helicopter on the map where you would like it to take off from, set as late-activated, with a group name of 'FAT COW'.  
@@ -67,4 +67,7 @@ The script is desinged to be easy to create your own perks for your use or to ea
 - Max uses per mission
 - Points cost
 
+## Demo Mission
+Check out the PERKS system together with our atmospheric Black Haw Down mission!  https://github.com/spencershepard/RotorOps/wiki/RotorOps-PERKS
+[Demo Mission: Black Hawk Down](https://dcs-helicopters.com/wp-content/uploads/2023/01/ROTOROPS PERKS 1_1 -  Black Hawk Down Pt. 1.miz)
 
