@@ -68,6 +68,6 @@ The script is desinged to be easy to create your own perks for your use or to ea
 - Points cost
 
 ## Demo Mission
-Check out the PERKS system together with our atmospheric Black Haw Down mission!  https://github.com/spencershepard/RotorOps/wiki/RotorOps-PERKS
-[Demo Mission: Black Hawk Down](https://dcs-helicopters.com/wp-content/uploads/2023/01/ROTOROPS PERKS 1_1 -  Black Hawk Down Pt. 1.miz)
+Check out the PERKS system together with our atmospheric Black Hawk Down mission!
+[Demo Mission: Black Hawk Down](https://dcs-helicopters.com/wp-content/uploads/2023/01/ROTOROPS_PERKS_1_1-Black_Hawk_Down_Pt_1.miz)
 
