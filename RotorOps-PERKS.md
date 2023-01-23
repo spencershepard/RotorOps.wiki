@@ -17,9 +17,9 @@ You can earn points from actions you take directly, like kills, or indirectly li
 - CTLD unpack crates
 
 ### Indirect
-- Dropped troops kill infantry
-- Dropped troops kill vehicles
-- Dropped troops kill tanks
+- CTLD dropped troops kill infantry
+- CTLD dropped troops kill vehicles
+- CTLD dropped troops kill tanks
 
 ### CAS Bonus
 When you kill enemy troops or vehicles near your friendly ground units, you earn a hefty CAS bonus for supporting the war on the ground.
