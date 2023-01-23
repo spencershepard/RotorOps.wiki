@@ -42,7 +42,10 @@ This perk requires a few objects on the map in order to work. This is because th
 - At lease one static FARP Ammo Depot, named 'FAT COW AMMO 1'
 - AT least one static FARP Fuel Depot, named 'FAT COW FUEL 1'
 - At least one static FARP Tent, named 'FAT COW TENT 1'
-Each time the perk is used, it will look for the next set of statics, ie. 'FAT COW FARP 2' etc, so you will need add more sets of these objects if you want to be able to use the perk multiple times in the same mission.  You only need to do this for the static FARP objects, not the CH-47.
+The static objects can be placed anywhere on the map. You probably want them placed outside the area of your mission so players don't see them until they are used to build the Fat Cow FARP. Each time the perk is used, it will look for the next set of statics, ie. 'FAT COW FARP 2' etc, so you will need add more sets of these objects if you want to be able to use the perk multiple times in the same mission.  You only need to do this for the static FARP objects, not the CH-47.
+
+For easy reference, this mission file contains the minimum basic setup for the Fatcow FARP:
+[Minimum viable FATCOW miz](http://dcs-helicopters.com/wp-content/uploads/2023/01/Fatcow-minimum.miz)
 
 ### Instant Strike
 Request a cruise missle strike at a designated location.  Right now this is essentially a demo for the perks system, and will likely be removed or modified in the future to be more realistic. 
