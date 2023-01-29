@@ -33,13 +33,13 @@ You can earn points from actions you take directly, like kills, or indirectly li
 ### CAS Bonus
 When you kill enemy troops or vehicles near your friendly ground units, you earn a hefty CAS bonus for supporting the war on the ground.
 
-## How to use Perks
-Spend points on Perks by using the 'ROTOROPS PERKS' F10 menu.  Perks can either be activated at your current position, or at a position that you mark on the map. 
-
-## Multicrew 
+### Multicrew 
 Perks works with multicrew!  In fact, Perks encourages multicrew with multiplied point earnings and shared costs. 
 - Everyone in the same group/aircraft will receive points for the group's actions.  ie. If the gunner gets a kill, the pilot recieves the same number of points.
 - Perk costs are divided among crew.
+
+## How to use Perks
+Spend points on Perks by using the 'ROTOROPS PERKS' F10 menu.  Perks can either be activated at your current position, or at a position that you mark on the map. 
 
 ![](http://dcs-helicopters.com/wp-content/uploads/2023/01/rotorops_perks.gif)
 
