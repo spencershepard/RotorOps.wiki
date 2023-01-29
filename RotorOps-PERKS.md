@@ -101,7 +101,7 @@ RotorOpsPerks.perks["strike"] = {
     action_function=requestStrikePerk   --the name of your predefined function to call when the perk is used
 }
 ```
-**See the latest version of the script for perk code samples, as this wiki may not be up to date. **
+**See the latest version of the script for perk code samples, as this wiki may not be up to date.**
 
 ## Demo Mission
 Check out the PERKS system together with our atmospheric Black Hawk Down mission!
