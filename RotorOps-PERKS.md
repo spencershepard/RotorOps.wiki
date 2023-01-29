@@ -36,6 +36,11 @@ When you kill enemy troops or vehicles near your friendly ground units, you earn
 ## How to use Perks
 Spend points on Perks by using the 'ROTOROPS PERKS' F10 menu.  Perks can either be activated at your current position, or at a position that you mark on the map. 
 
+## Multicrew 
+Perks works with multicrew!  In fact, Perks encourages multicrew with multiplied point earnings and shared costs. 
+- Everyone in the same group/aircraft will receive points for the group's actions.  ie. If the gunner gets a kill, the pilot recieves the same number of points.
+- Perk costs are divided among crew.
+
 ![](http://dcs-helicopters.com/wp-content/uploads/2023/01/rotorops_perks.gif)
 
 ### Fatcow FARP
@@ -96,6 +101,7 @@ RotorOpsPerks.perks["strike"] = {
     action_function=requestStrikePerk   --the name of your predefined function to call when the perk is used
 }
 ```
+**See the latest version of the script for perk code samples, as this wiki may not be up to date. **
 
 ## Demo Mission
 Check out the PERKS system together with our atmospheric Black Hawk Down mission!
